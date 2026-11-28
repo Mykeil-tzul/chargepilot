@@ -40,3 +40,7 @@ Automated tests cover battery math, charging taper, compatible connectors, unrea
 - Tesla Model Y photo by [Vauxford](https://commons.wikimedia.org/wiki/File:2022_Tesla_Model_Y_Long_Range_AWD_Front.jpg), resized from the original under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - Charging site photo by [Connor Williams](https://commons.wikimedia.org/wiki/File:Tesla_charging_station.jpg), resized from the original under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 - Vehicle film: [The New Model Y](https://www.youtube.com/watch?v=Jt7DqX2AlNo) from Tesla. The film is a visual reference. Trip and range estimates use the editable vehicle assumptions in the app.
+
+## Real-world validation
+
+Before departure, save the vehicle assumptions, route, reserve, expected stops, time and cost. After the trip, record actual distance, arrival/departure charge, station power, queue time, charging time, billed kWh and price. Compare errors separately; do not change the original estimate afterward. Remove receipts or location details you do not want public. No real-trip validation is claimed yet. See [the validation checklist](VALIDATION.md) for the next case study.

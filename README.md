@@ -44,3 +44,7 @@ Automated tests cover battery math, charging taper, compatible connectors, unrea
 ## Real-world validation
 
 Before departure, save the vehicle assumptions, route, reserve, expected stops, time and cost. After the trip, record actual distance, arrival/departure charge, station power, queue time, charging time, billed kWh and price. Compare errors separately; do not change the original estimate afterward. Remove receipts or location details you do not want public. No real-trip validation is claimed yet. See [the validation checklist](VALIDATION.md) for the next case study.
+
+## What the external charging check found
+
+The [external case study](research/EXTERNAL-CASE.md) compares unchanged estimates with a published MotorTrend charging session. The app underestimates 5–80% charging by 11.33 minutes and 5–100% by 31.65 minutes under its generic vehicle assumptions. This reveals an optimistic taper model, especially near full charge. Modeled charging time is not a guaranteed itinerary. Measured trip-cost validation remains pending.
